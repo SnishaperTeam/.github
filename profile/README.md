@@ -21,14 +21,9 @@ A desktop application supporting multiple methods to bypass SNI blocking, design
 <div align="center">
 <table>
 <tr>
-<td width="50%">
+<td width="75%">
 
 [![SniShaper](https://githubcard.com/SnishaperTeam/SniShaper.svg)](https://githubcard.com/SnishaperTeam/SniShaper/card?utm_source=github&utm_medium=readme)
-
-</td>
-<td width="50%">
-
-[![Snishaper-Droid](https://githubcard.com/SnishaperTeam/Snishaper-Droid.svg)](https://githubcard.com/SnishaperTeam/Snishaper-Droid/card?utm_source=github&utm_medium=readme)
 
 </td>
 </tr>
@@ -38,19 +33,13 @@ A desktop application supporting multiple methods to bypass SNI blocking, design
 
 </div>
 
-## FlowWeaver & snishaper-core
-
-[FlowWeaver](https://github.com/SnishaperTeam/FlowWeaver) is the full-featured local proxy client and gateway: Clash subscription support, multi-protocol nodes (Shadowsocks, VMess, VLESS, Trojan, TUIC, Hysteria2, WireGuard, SOCKS5, HTTP), UDP relay and TUN virtual adapter integration. Both SniShaper and FlowWeaver take their proxy engine from the standalone [snishaper-core](https://github.com/SnishaperTeam/snishaper-core) library: proxy server, rule engine, DoH resolver, certificate manager and TUN dataplane in one reusable Go module.
+##  snishaper-core
+[snishaper-core](https://github.com/SnishaperTeam/snishaper-core) library: proxy server, rule engine, DoH resolver, certificate manager and TUN dataplane in one reusable Go module.
 
 <div align="center">
 <table>
 <tr>
-<td width="50%">
-
-[![FlowWeaver](https://githubcard.com/SnishaperTeam/FlowWeaver.svg)](https://githubcard.com/SnishaperTeam/FlowWeaver/card?utm_source=github&utm_medium=readme)
-
-</td>
-<td width="50%">
+<td width="75%">
 
 [![snishaper-core](https://githubcard.com/SnishaperTeam/snishaper-core.svg)](https://githubcard.com/SnishaperTeam/snishaper-core/card?utm_source=github&utm_medium=readme)
 
@@ -59,26 +48,6 @@ A desktop application supporting multiple methods to bypass SNI blocking, design
 </table>
 </div>
 
-## lumine
-
-Clash-style network proxy implementations across multiple platforms, bringing familiar Clash-style proxy functionality to mobile platforms with a consistent user experience across ecosystems.
-
-<div align="center">
-<table>
-<tr>
-<td width="50%">
-
-[![lumine-for-harmonyos](https://githubcard.com/SnishaperTeam/lumine-for-harmonyos.svg)](https://githubcard.com/SnishaperTeam/lumine-for-harmonyos/card?utm_source=github&utm_medium=readme)
-
-</td>
-<td width="50%">
-
-[![lumine-for-android](https://githubcard.com/SnishaperTeam/lumine-for-android.svg)](https://githubcard.com/SnishaperTeam/lumine-for-android/card?utm_source=github&utm_medium=readme)
-
-</td>
-</tr>
-</table>
-</div>
 
 ## Related Tools
 
